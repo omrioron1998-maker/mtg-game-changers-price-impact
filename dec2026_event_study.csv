@@ -1,0 +1,901 @@
+date,name,group,price
+2026-09-23,Consecrated Sphinx,Removed from GC,29.43
+2026-09-24,Consecrated Sphinx,Removed from GC,32.09
+2026-09-25,Consecrated Sphinx,Removed from GC,32.09
+2026-09-26,Consecrated Sphinx,Removed from GC,31.83
+2026-09-27,Consecrated Sphinx,Removed from GC,33.61
+2026-09-28,Consecrated Sphinx,Removed from GC,33.68
+2026-09-29,Consecrated Sphinx,Removed from GC,33.68
+2026-09-30,Consecrated Sphinx,Removed from GC,33.68
+2026-10-01,Consecrated Sphinx,Removed from GC,33.68
+2026-10-02,Consecrated Sphinx,Removed from GC,34.22
+2026-10-03,Consecrated Sphinx,Removed from GC,34.19
+2026-10-04,Consecrated Sphinx,Removed from GC,33.79
+2026-10-05,Consecrated Sphinx,Removed from GC,33.36
+2026-10-06,Consecrated Sphinx,Removed from GC,33.14
+2026-10-07,Consecrated Sphinx,Removed from GC,33.14
+2026-10-08,Consecrated Sphinx,Removed from GC,32.8
+2026-10-09,Consecrated Sphinx,Removed from GC,32.89
+2026-10-10,Consecrated Sphinx,Removed from GC,32.89
+2026-10-11,Consecrated Sphinx,Removed from GC,32.35
+2026-10-12,Consecrated Sphinx,Removed from GC,32.35
+2026-10-13,Consecrated Sphinx,Removed from GC,32.65
+2026-10-15,Consecrated Sphinx,Removed from GC,32.34
+2026-10-16,Consecrated Sphinx,Removed from GC,32.09
+2026-10-17,Consecrated Sphinx,Removed from GC,32.09
+2026-10-18,Consecrated Sphinx,Removed from GC,32.09
+2026-10-19,Consecrated Sphinx,Removed from GC,32.22
+2026-10-20,Consecrated Sphinx,Removed from GC,32.22
+2026-10-21,Consecrated Sphinx,Removed from GC,32.22
+2026-10-22,Consecrated Sphinx,Removed from GC,32.31
+2026-10-23,Consecrated Sphinx,Removed from GC,31.75
+2026-10-24,Consecrated Sphinx,Removed from GC,32.26
+2026-10-25,Consecrated Sphinx,Removed from GC,32.26
+2026-10-26,Consecrated Sphinx,Removed from GC,31.88
+2026-10-27,Consecrated Sphinx,Removed from GC,32.06
+2026-10-28,Consecrated Sphinx,Removed from GC,32.06
+2026-10-29,Consecrated Sphinx,Removed from GC,32.62
+2026-10-30,Consecrated Sphinx,Removed from GC,32.62
+2026-10-31,Consecrated Sphinx,Removed from GC,33.05
+2026-11-01,Consecrated Sphinx,Removed from GC,33.05
+2026-11-02,Consecrated Sphinx,Removed from GC,33.05
+2026-11-03,Consecrated Sphinx,Removed from GC,33.05
+2026-11-04,Consecrated Sphinx,Removed from GC,33.05
+2026-11-05,Consecrated Sphinx,Removed from GC,32.79
+2026-11-06,Consecrated Sphinx,Removed from GC,33.13
+2026-11-07,Consecrated Sphinx,Removed from GC,33.13
+2026-11-08,Consecrated Sphinx,Removed from GC,33.07
+2026-11-09,Consecrated Sphinx,Removed from GC,33.07
+2026-11-10,Consecrated Sphinx,Removed from GC,32.91
+2026-11-11,Consecrated Sphinx,Removed from GC,32.91
+2026-11-12,Consecrated Sphinx,Removed from GC,32.91
+2026-11-13,Consecrated Sphinx,Removed from GC,32.91
+2026-11-14,Consecrated Sphinx,Removed from GC,32.95
+2026-11-15,Consecrated Sphinx,Removed from GC,32.95
+2026-11-16,Consecrated Sphinx,Removed from GC,32.86
+2026-11-17,Consecrated Sphinx,Removed from GC,33.36
+2026-11-18,Consecrated Sphinx,Removed from GC,33.4
+2026-11-19,Consecrated Sphinx,Removed from GC,33.28
+2026-11-20,Consecrated Sphinx,Removed from GC,33.28
+2026-11-21,Consecrated Sphinx,Removed from GC,33.28
+2026-11-22,Consecrated Sphinx,Removed from GC,33.3
+2026-11-23,Consecrated Sphinx,Removed from GC,33.3
+2026-11-24,Consecrated Sphinx,Removed from GC,32.76
+2026-11-25,Consecrated Sphinx,Removed from GC,32.3
+2026-11-26,Consecrated Sphinx,Removed from GC,32.77
+2026-11-27,Consecrated Sphinx,Removed from GC,32.77
+2026-11-28,Consecrated Sphinx,Removed from GC,32.06
+2026-11-29,Consecrated Sphinx,Removed from GC,31.59
+2026-11-30,Consecrated Sphinx,Removed from GC,31.83
+2026-12-01,Consecrated Sphinx,Removed from GC,30.82
+2026-12-02,Consecrated Sphinx,Removed from GC,30.99
+2026-12-03,Consecrated Sphinx,Removed from GC,30.73
+2026-12-04,Consecrated Sphinx,Removed from GC,31.11
+2026-12-05,Consecrated Sphinx,Removed from GC,31.31
+2026-12-06,Consecrated Sphinx,Removed from GC,31.72
+2026-12-07,Consecrated Sphinx,Removed from GC,32.32
+2026-12-08,Consecrated Sphinx,Removed from GC,32.47
+2026-12-09,Consecrated Sphinx,Removed from GC,32.39
+2026-12-10,Consecrated Sphinx,Removed from GC,32.47
+2026-12-11,Consecrated Sphinx,Removed from GC,32.4
+2026-12-12,Consecrated Sphinx,Removed from GC,32.4
+2026-12-13,Consecrated Sphinx,Removed from GC,32.35
+2026-12-14,Consecrated Sphinx,Removed from GC,32.14
+2026-12-15,Consecrated Sphinx,Removed from GC,32.06
+2026-12-16,Consecrated Sphinx,Removed from GC,31.97
+2026-12-17,Consecrated Sphinx,Removed from GC,31.97
+2026-12-18,Consecrated Sphinx,Removed from GC,32.11
+2026-12-19,Consecrated Sphinx,Removed from GC,33.51
+2026-12-20,Consecrated Sphinx,Removed from GC,33.79
+2026-12-21,Consecrated Sphinx,Removed from GC,33.95
+2026-12-22,Consecrated Sphinx,Removed from GC,33.95
+2026-09-23,Esper Sentinel,Control,62.71
+2026-09-24,Esper Sentinel,Control,62.96
+2026-09-25,Esper Sentinel,Control,62.68
+2026-09-26,Esper Sentinel,Control,62.32
+2026-09-27,Esper Sentinel,Control,61.63
+2026-09-28,Esper Sentinel,Control,61.34
+2026-09-29,Esper Sentinel,Control,61.15
+2026-09-30,Esper Sentinel,Control,60.83
+2026-10-01,Esper Sentinel,Control,60.14
+2026-10-02,Esper Sentinel,Control,60.38
+2026-10-03,Esper Sentinel,Control,59.98
+2026-10-04,Esper Sentinel,Control,59.17
+2026-10-05,Esper Sentinel,Control,58.87
+2026-10-06,Esper Sentinel,Control,58.51
+2026-10-07,Esper Sentinel,Control,58.14
+2026-10-08,Esper Sentinel,Control,58.16
+2026-10-09,Esper Sentinel,Control,57.99
+2026-10-10,Esper Sentinel,Control,58.01
+2026-10-11,Esper Sentinel,Control,57.35
+2026-10-12,Esper Sentinel,Control,56.32
+2026-10-13,Esper Sentinel,Control,56.46
+2026-10-15,Esper Sentinel,Control,55.19
+2026-10-16,Esper Sentinel,Control,55.29
+2026-10-17,Esper Sentinel,Control,55.01
+2026-10-18,Esper Sentinel,Control,52.77
+2026-10-19,Esper Sentinel,Control,51.57
+2026-10-20,Esper Sentinel,Control,48.34
+2026-10-21,Esper Sentinel,Control,48.32
+2026-10-22,Esper Sentinel,Control,51.86
+2026-10-23,Esper Sentinel,Control,50.38
+2026-10-24,Esper Sentinel,Control,50.98
+2026-10-25,Esper Sentinel,Control,52.64
+2026-10-26,Esper Sentinel,Control,54.08
+2026-10-27,Esper Sentinel,Control,54.19
+2026-10-28,Esper Sentinel,Control,54.35
+2026-10-29,Esper Sentinel,Control,54.82
+2026-10-30,Esper Sentinel,Control,55.38
+2026-10-31,Esper Sentinel,Control,54.15
+2026-11-01,Esper Sentinel,Control,53.62
+2026-11-02,Esper Sentinel,Control,54.56
+2026-11-03,Esper Sentinel,Control,54.18
+2026-11-04,Esper Sentinel,Control,53.0
+2026-11-05,Esper Sentinel,Control,51.23
+2026-11-06,Esper Sentinel,Control,52.21
+2026-11-07,Esper Sentinel,Control,52.41
+2026-11-08,Esper Sentinel,Control,52.87
+2026-11-09,Esper Sentinel,Control,53.12
+2026-11-10,Esper Sentinel,Control,52.66
+2026-11-11,Esper Sentinel,Control,53.31
+2026-11-12,Esper Sentinel,Control,54.71
+2026-11-13,Esper Sentinel,Control,55.13
+2026-11-14,Esper Sentinel,Control,54.87
+2026-11-15,Esper Sentinel,Control,52.04
+2026-11-16,Esper Sentinel,Control,50.48
+2026-11-17,Esper Sentinel,Control,51.13
+2026-11-18,Esper Sentinel,Control,52.23
+2026-11-19,Esper Sentinel,Control,52.81
+2026-11-20,Esper Sentinel,Control,52.92
+2026-11-21,Esper Sentinel,Control,52.95
+2026-11-22,Esper Sentinel,Control,52.98
+2026-11-23,Esper Sentinel,Control,53.35
+2026-11-24,Esper Sentinel,Control,53.99
+2026-11-25,Esper Sentinel,Control,55.09
+2026-11-26,Esper Sentinel,Control,53.34
+2026-11-27,Esper Sentinel,Control,49.2
+2026-11-28,Esper Sentinel,Control,52.25
+2026-11-29,Esper Sentinel,Control,53.96
+2026-11-30,Esper Sentinel,Control,53.26
+2026-12-01,Esper Sentinel,Control,54.18
+2026-12-02,Esper Sentinel,Control,55.25
+2026-12-03,Esper Sentinel,Control,54.56
+2026-12-04,Esper Sentinel,Control,54.73
+2026-12-05,Esper Sentinel,Control,54.59
+2026-12-06,Esper Sentinel,Control,54.7
+2026-12-07,Esper Sentinel,Control,55.36
+2026-12-08,Esper Sentinel,Control,56.42
+2026-12-09,Esper Sentinel,Control,58.71
+2026-12-10,Esper Sentinel,Control,59.22
+2026-12-11,Esper Sentinel,Control,58.9
+2026-12-12,Esper Sentinel,Control,58.38
+2026-12-13,Esper Sentinel,Control,59.53
+2026-12-14,Esper Sentinel,Control,60.39
+2026-12-15,Esper Sentinel,Control,62.07
+2026-12-16,Esper Sentinel,Control,61.08
+2026-12-17,Esper Sentinel,Control,61.11
+2026-12-18,Esper Sentinel,Control,60.29
+2026-12-19,Esper Sentinel,Control,60.12
+2026-12-20,Esper Sentinel,Control,59.7
+2026-12-21,Esper Sentinel,Control,59.26
+2026-12-22,Esper Sentinel,Control,58.37
+2026-09-23,Fierce Guardianship,Control,64.69
+2026-09-24,Fierce Guardianship,Control,64.87
+2026-09-25,Fierce Guardianship,Control,64.85
+2026-09-26,Fierce Guardianship,Control,64.85
+2026-09-27,Fierce Guardianship,Control,64.85
+2026-09-28,Fierce Guardianship,Control,65.16
+2026-09-29,Fierce Guardianship,Control,65.16
+2026-09-30,Fierce Guardianship,Control,64.95
+2026-10-01,Fierce Guardianship,Control,64.02
+2026-10-02,Fierce Guardianship,Control,64.02
+2026-10-03,Fierce Guardianship,Control,64.02
+2026-10-04,Fierce Guardianship,Control,63.92
+2026-10-05,Fierce Guardianship,Control,63.92
+2026-10-06,Fierce Guardianship,Control,63.92
+2026-10-07,Fierce Guardianship,Control,63.92
+2026-10-08,Fierce Guardianship,Control,63.65
+2026-10-09,Fierce Guardianship,Control,63.43
+2026-10-10,Fierce Guardianship,Control,63.43
+2026-10-11,Fierce Guardianship,Control,63.43
+2026-10-12,Fierce Guardianship,Control,63.31
+2026-10-13,Fierce Guardianship,Control,63.47
+2026-10-15,Fierce Guardianship,Control,62.97
+2026-10-16,Fierce Guardianship,Control,63.88
+2026-10-17,Fierce Guardianship,Control,63.58
+2026-10-18,Fierce Guardianship,Control,64.27
+2026-10-19,Fierce Guardianship,Control,64.44
+2026-10-20,Fierce Guardianship,Control,64.07
+2026-10-21,Fierce Guardianship,Control,64.07
+2026-10-22,Fierce Guardianship,Control,64.47
+2026-10-23,Fierce Guardianship,Control,64.74
+2026-10-24,Fierce Guardianship,Control,65.01
+2026-10-25,Fierce Guardianship,Control,65.1
+2026-10-26,Fierce Guardianship,Control,66.95
+2026-10-27,Fierce Guardianship,Control,67.13
+2026-10-28,Fierce Guardianship,Control,67.32
+2026-10-29,Fierce Guardianship,Control,67.28
+2026-10-30,Fierce Guardianship,Control,66.96
+2026-10-31,Fierce Guardianship,Control,66.59
+2026-11-01,Fierce Guardianship,Control,65.73
+2026-11-02,Fierce Guardianship,Control,63.62
+2026-11-03,Fierce Guardianship,Control,63.18
+2026-11-04,Fierce Guardianship,Control,64.49
+2026-11-05,Fierce Guardianship,Control,63.69
+2026-11-06,Fierce Guardianship,Control,63.69
+2026-11-07,Fierce Guardianship,Control,63.76
+2026-11-08,Fierce Guardianship,Control,63.76
+2026-11-09,Fierce Guardianship,Control,64.05
+2026-11-10,Fierce Guardianship,Control,63.9
+2026-11-11,Fierce Guardianship,Control,64.5
+2026-11-12,Fierce Guardianship,Control,65.16
+2026-11-13,Fierce Guardianship,Control,65.9
+2026-11-14,Fierce Guardianship,Control,65.9
+2026-11-15,Fierce Guardianship,Control,64.98
+2026-11-16,Fierce Guardianship,Control,64.98
+2026-11-17,Fierce Guardianship,Control,65.54
+2026-11-18,Fierce Guardianship,Control,65.54
+2026-11-19,Fierce Guardianship,Control,65.54
+2026-11-20,Fierce Guardianship,Control,65.08
+2026-11-21,Fierce Guardianship,Control,64.97
+2026-11-22,Fierce Guardianship,Control,64.35
+2026-11-23,Fierce Guardianship,Control,63.57
+2026-11-24,Fierce Guardianship,Control,63.57
+2026-11-25,Fierce Guardianship,Control,64.12
+2026-11-26,Fierce Guardianship,Control,64.08
+2026-11-27,Fierce Guardianship,Control,63.49
+2026-11-28,Fierce Guardianship,Control,60.71
+2026-11-29,Fierce Guardianship,Control,60.12
+2026-11-30,Fierce Guardianship,Control,61.29
+2026-12-01,Fierce Guardianship,Control,61.9
+2026-12-02,Fierce Guardianship,Control,62.54
+2026-12-03,Fierce Guardianship,Control,63.61
+2026-12-04,Fierce Guardianship,Control,64.27
+2026-12-05,Fierce Guardianship,Control,63.91
+2026-12-06,Fierce Guardianship,Control,63.68
+2026-12-07,Fierce Guardianship,Control,63.7
+2026-12-08,Fierce Guardianship,Control,63.78
+2026-12-09,Fierce Guardianship,Control,63.28
+2026-12-10,Fierce Guardianship,Control,63.28
+2026-12-11,Fierce Guardianship,Control,63.71
+2026-12-12,Fierce Guardianship,Control,64.29
+2026-12-13,Fierce Guardianship,Control,65.02
+2026-12-14,Fierce Guardianship,Control,64.61
+2026-12-15,Fierce Guardianship,Control,64.37
+2026-12-16,Fierce Guardianship,Control,66.97
+2026-12-17,Fierce Guardianship,Control,67.22
+2026-12-18,Fierce Guardianship,Control,66.96
+2026-12-19,Fierce Guardianship,Control,67.23
+2026-12-20,Fierce Guardianship,Control,66.33
+2026-12-21,Fierce Guardianship,Control,66.42
+2026-12-22,Fierce Guardianship,Control,66.42
+2026-09-23,Force of Negation,Control,53.44
+2026-09-24,Force of Negation,Control,53.44
+2026-09-25,Force of Negation,Control,52.62
+2026-09-26,Force of Negation,Control,52.62
+2026-09-27,Force of Negation,Control,52.46
+2026-09-28,Force of Negation,Control,52.13
+2026-09-29,Force of Negation,Control,52.22
+2026-09-30,Force of Negation,Control,52.11
+2026-10-01,Force of Negation,Control,51.8
+2026-10-02,Force of Negation,Control,51.16
+2026-10-03,Force of Negation,Control,51.16
+2026-10-04,Force of Negation,Control,51.16
+2026-10-05,Force of Negation,Control,50.96
+2026-10-06,Force of Negation,Control,50.63
+2026-10-07,Force of Negation,Control,50.63
+2026-10-08,Force of Negation,Control,50.63
+2026-10-09,Force of Negation,Control,49.6
+2026-10-10,Force of Negation,Control,49.6
+2026-10-11,Force of Negation,Control,49.6
+2026-10-12,Force of Negation,Control,48.61
+2026-10-13,Force of Negation,Control,48.61
+2026-10-15,Force of Negation,Control,47.81
+2026-10-16,Force of Negation,Control,47.43
+2026-10-17,Force of Negation,Control,46.03
+2026-10-18,Force of Negation,Control,46.53
+2026-10-19,Force of Negation,Control,45.94
+2026-10-20,Force of Negation,Control,45.29
+2026-10-21,Force of Negation,Control,45.52
+2026-10-22,Force of Negation,Control,45.43
+2026-10-23,Force of Negation,Control,45.69
+2026-10-24,Force of Negation,Control,45.6
+2026-10-25,Force of Negation,Control,45.6
+2026-10-26,Force of Negation,Control,45.68
+2026-10-27,Force of Negation,Control,45.74
+2026-10-28,Force of Negation,Control,45.74
+2026-10-29,Force of Negation,Control,45.64
+2026-10-30,Force of Negation,Control,45.64
+2026-10-31,Force of Negation,Control,46.6
+2026-11-01,Force of Negation,Control,46.59
+2026-11-02,Force of Negation,Control,46.81
+2026-11-03,Force of Negation,Control,46.81
+2026-11-04,Force of Negation,Control,47.22
+2026-11-05,Force of Negation,Control,47.42
+2026-11-06,Force of Negation,Control,47.74
+2026-11-07,Force of Negation,Control,47.01
+2026-11-08,Force of Negation,Control,47.01
+2026-11-09,Force of Negation,Control,46.56
+2026-11-10,Force of Negation,Control,47.04
+2026-11-11,Force of Negation,Control,46.78
+2026-11-12,Force of Negation,Control,47.13
+2026-11-13,Force of Negation,Control,47.13
+2026-11-14,Force of Negation,Control,47.03
+2026-11-15,Force of Negation,Control,46.62
+2026-11-16,Force of Negation,Control,46.58
+2026-11-17,Force of Negation,Control,46.41
+2026-11-18,Force of Negation,Control,46.18
+2026-11-19,Force of Negation,Control,46.18
+2026-11-20,Force of Negation,Control,46.18
+2026-11-21,Force of Negation,Control,46.18
+2026-11-22,Force of Negation,Control,46.22
+2026-11-23,Force of Negation,Control,46.22
+2026-11-24,Force of Negation,Control,46.22
+2026-11-25,Force of Negation,Control,45.88
+2026-11-26,Force of Negation,Control,46.05
+2026-11-27,Force of Negation,Control,46.15
+2026-11-28,Force of Negation,Control,45.62
+2026-11-29,Force of Negation,Control,45.46
+2026-11-30,Force of Negation,Control,48.01
+2026-12-01,Force of Negation,Control,48.14
+2026-12-02,Force of Negation,Control,48.26
+2026-12-03,Force of Negation,Control,48.26
+2026-12-04,Force of Negation,Control,48.36
+2026-12-05,Force of Negation,Control,48.31
+2026-12-06,Force of Negation,Control,48.87
+2026-12-07,Force of Negation,Control,49.0
+2026-12-08,Force of Negation,Control,49.0
+2026-12-09,Force of Negation,Control,49.0
+2026-12-10,Force of Negation,Control,49.0
+2026-12-11,Force of Negation,Control,49.0
+2026-12-12,Force of Negation,Control,48.9
+2026-12-13,Force of Negation,Control,48.9
+2026-12-14,Force of Negation,Control,49.0
+2026-12-15,Force of Negation,Control,49.24
+2026-12-16,Force of Negation,Control,49.34
+2026-12-17,Force of Negation,Control,49.34
+2026-12-18,Force of Negation,Control,49.61
+2026-12-19,Force of Negation,Control,50.12
+2026-12-20,Force of Negation,Control,50.65
+2026-12-21,Force of Negation,Control,50.65
+2026-12-22,Force of Negation,Control,50.65
+2026-09-23,Gemstone Caverns,Added to GC,62.24
+2026-09-24,Gemstone Caverns,Added to GC,61.92
+2026-09-25,Gemstone Caverns,Added to GC,62.0
+2026-09-26,Gemstone Caverns,Added to GC,62.43
+2026-09-27,Gemstone Caverns,Added to GC,62.71
+2026-09-28,Gemstone Caverns,Added to GC,62.71
+2026-09-29,Gemstone Caverns,Added to GC,62.87
+2026-09-30,Gemstone Caverns,Added to GC,62.87
+2026-10-01,Gemstone Caverns,Added to GC,63.37
+2026-10-02,Gemstone Caverns,Added to GC,63.37
+2026-10-03,Gemstone Caverns,Added to GC,63.37
+2026-10-04,Gemstone Caverns,Added to GC,63.57
+2026-10-05,Gemstone Caverns,Added to GC,63.07
+2026-10-06,Gemstone Caverns,Added to GC,63.41
+2026-10-07,Gemstone Caverns,Added to GC,63.77
+2026-10-08,Gemstone Caverns,Added to GC,63.77
+2026-10-09,Gemstone Caverns,Added to GC,63.03
+2026-10-10,Gemstone Caverns,Added to GC,62.05
+2026-10-11,Gemstone Caverns,Added to GC,61.54
+2026-10-12,Gemstone Caverns,Added to GC,60.73
+2026-10-13,Gemstone Caverns,Added to GC,60.93
+2026-10-15,Gemstone Caverns,Added to GC,60.64
+2026-10-16,Gemstone Caverns,Added to GC,59.81
+2026-10-17,Gemstone Caverns,Added to GC,59.38
+2026-10-18,Gemstone Caverns,Added to GC,59.38
+2026-10-19,Gemstone Caverns,Added to GC,60.03
+2026-10-20,Gemstone Caverns,Added to GC,59.99
+2026-10-21,Gemstone Caverns,Added to GC,59.85
+2026-10-22,Gemstone Caverns,Added to GC,60.41
+2026-10-23,Gemstone Caverns,Added to GC,60.11
+2026-10-24,Gemstone Caverns,Added to GC,60.45
+2026-10-25,Gemstone Caverns,Added to GC,60.85
+2026-10-26,Gemstone Caverns,Added to GC,61.38
+2026-10-27,Gemstone Caverns,Added to GC,61.38
+2026-10-28,Gemstone Caverns,Added to GC,61.38
+2026-10-29,Gemstone Caverns,Added to GC,61.68
+2026-10-30,Gemstone Caverns,Added to GC,61.68
+2026-10-31,Gemstone Caverns,Added to GC,61.99
+2026-11-01,Gemstone Caverns,Added to GC,61.95
+2026-11-02,Gemstone Caverns,Added to GC,62.03
+2026-11-03,Gemstone Caverns,Added to GC,62.51
+2026-11-04,Gemstone Caverns,Added to GC,62.89
+2026-11-05,Gemstone Caverns,Added to GC,62.77
+2026-11-06,Gemstone Caverns,Added to GC,62.39
+2026-11-07,Gemstone Caverns,Added to GC,62.24
+2026-11-08,Gemstone Caverns,Added to GC,62.67
+2026-11-09,Gemstone Caverns,Added to GC,62.39
+2026-11-10,Gemstone Caverns,Added to GC,61.97
+2026-11-11,Gemstone Caverns,Added to GC,61.57
+2026-11-12,Gemstone Caverns,Added to GC,61.57
+2026-11-13,Gemstone Caverns,Added to GC,62.1
+2026-11-14,Gemstone Caverns,Added to GC,62.18
+2026-11-15,Gemstone Caverns,Added to GC,61.48
+2026-11-16,Gemstone Caverns,Added to GC,60.75
+2026-11-17,Gemstone Caverns,Added to GC,60.64
+2026-11-18,Gemstone Caverns,Added to GC,60.44
+2026-11-19,Gemstone Caverns,Added to GC,59.9
+2026-11-20,Gemstone Caverns,Added to GC,60.03
+2026-11-21,Gemstone Caverns,Added to GC,60.42
+2026-11-22,Gemstone Caverns,Added to GC,60.23
+2026-11-23,Gemstone Caverns,Added to GC,60.67
+2026-11-24,Gemstone Caverns,Added to GC,60.73
+2026-11-25,Gemstone Caverns,Added to GC,61.01
+2026-11-26,Gemstone Caverns,Added to GC,60.83
+2026-11-27,Gemstone Caverns,Added to GC,60.18
+2026-11-28,Gemstone Caverns,Added to GC,60.33
+2026-11-29,Gemstone Caverns,Added to GC,60.63
+2026-11-30,Gemstone Caverns,Added to GC,60.44
+2026-12-01,Gemstone Caverns,Added to GC,61.09
+2026-12-02,Gemstone Caverns,Added to GC,61.45
+2026-12-03,Gemstone Caverns,Added to GC,61.45
+2026-12-04,Gemstone Caverns,Added to GC,61.45
+2026-12-05,Gemstone Caverns,Added to GC,61.45
+2026-12-06,Gemstone Caverns,Added to GC,61.45
+2026-12-07,Gemstone Caverns,Added to GC,61.46
+2026-12-08,Gemstone Caverns,Added to GC,61.97
+2026-12-09,Gemstone Caverns,Added to GC,61.97
+2026-12-10,Gemstone Caverns,Added to GC,62.55
+2026-12-11,Gemstone Caverns,Added to GC,62.5
+2026-12-12,Gemstone Caverns,Added to GC,62.61
+2026-12-13,Gemstone Caverns,Added to GC,62.61
+2026-12-14,Gemstone Caverns,Added to GC,62.94
+2026-12-15,Gemstone Caverns,Added to GC,62.16
+2026-12-16,Gemstone Caverns,Added to GC,62.74
+2026-12-17,Gemstone Caverns,Added to GC,62.87
+2026-12-18,Gemstone Caverns,Added to GC,62.87
+2026-12-19,Gemstone Caverns,Added to GC,62.87
+2026-12-20,Gemstone Caverns,Added to GC,62.87
+2026-12-21,Gemstone Caverns,Added to GC,62.96
+2026-12-22,Gemstone Caverns,Added to GC,62.98
+2026-09-23,Mana Drain,Control,57.79
+2026-09-24,Mana Drain,Control,57.55
+2026-09-25,Mana Drain,Control,57.31
+2026-09-26,Mana Drain,Control,57.01
+2026-09-27,Mana Drain,Control,57.01
+2026-09-28,Mana Drain,Control,57.01
+2026-09-29,Mana Drain,Control,57.19
+2026-09-30,Mana Drain,Control,57.19
+2026-10-01,Mana Drain,Control,57.19
+2026-10-02,Mana Drain,Control,57.19
+2026-10-03,Mana Drain,Control,57.19
+2026-10-04,Mana Drain,Control,57.19
+2026-10-05,Mana Drain,Control,57.0
+2026-10-06,Mana Drain,Control,57.04
+2026-10-07,Mana Drain,Control,56.89
+2026-10-08,Mana Drain,Control,56.89
+2026-10-09,Mana Drain,Control,56.43
+2026-10-10,Mana Drain,Control,56.43
+2026-10-11,Mana Drain,Control,56.43
+2026-10-12,Mana Drain,Control,56.17
+2026-10-13,Mana Drain,Control,56.17
+2026-10-15,Mana Drain,Control,56.12
+2026-10-16,Mana Drain,Control,56.12
+2026-10-17,Mana Drain,Control,56.12
+2026-10-18,Mana Drain,Control,56.12
+2026-10-19,Mana Drain,Control,56.12
+2026-10-20,Mana Drain,Control,56.33
+2026-10-21,Mana Drain,Control,56.33
+2026-10-22,Mana Drain,Control,56.41
+2026-10-23,Mana Drain,Control,55.96
+2026-10-24,Mana Drain,Control,56.04
+2026-10-25,Mana Drain,Control,56.04
+2026-10-26,Mana Drain,Control,55.56
+2026-10-27,Mana Drain,Control,55.76
+2026-10-28,Mana Drain,Control,54.9
+2026-10-29,Mana Drain,Control,54.54
+2026-10-30,Mana Drain,Control,54.62
+2026-10-31,Mana Drain,Control,54.83
+2026-11-01,Mana Drain,Control,54.83
+2026-11-02,Mana Drain,Control,54.83
+2026-11-03,Mana Drain,Control,54.58
+2026-11-04,Mana Drain,Control,54.73
+2026-11-05,Mana Drain,Control,55.51
+2026-11-06,Mana Drain,Control,54.45
+2026-11-07,Mana Drain,Control,54.1
+2026-11-08,Mana Drain,Control,53.72
+2026-11-09,Mana Drain,Control,53.72
+2026-11-10,Mana Drain,Control,53.74
+2026-11-11,Mana Drain,Control,53.33
+2026-11-12,Mana Drain,Control,52.67
+2026-11-13,Mana Drain,Control,52.67
+2026-11-14,Mana Drain,Control,51.47
+2026-11-15,Mana Drain,Control,51.46
+2026-11-16,Mana Drain,Control,51.04
+2026-11-17,Mana Drain,Control,50.69
+2026-11-18,Mana Drain,Control,50.46
+2026-11-19,Mana Drain,Control,50.35
+2026-11-20,Mana Drain,Control,50.55
+2026-11-21,Mana Drain,Control,49.05
+2026-11-22,Mana Drain,Control,48.62
+2026-11-23,Mana Drain,Control,48.44
+2026-11-24,Mana Drain,Control,49.1
+2026-11-25,Mana Drain,Control,49.92
+2026-11-26,Mana Drain,Control,50.55
+2026-11-27,Mana Drain,Control,50.31
+2026-11-28,Mana Drain,Control,50.32
+2026-11-29,Mana Drain,Control,50.7
+2026-11-30,Mana Drain,Control,51.35
+2026-12-01,Mana Drain,Control,52.12
+2026-12-02,Mana Drain,Control,52.85
+2026-12-03,Mana Drain,Control,52.85
+2026-12-04,Mana Drain,Control,52.85
+2026-12-05,Mana Drain,Control,52.85
+2026-12-06,Mana Drain,Control,52.94
+2026-12-07,Mana Drain,Control,52.94
+2026-12-08,Mana Drain,Control,52.94
+2026-12-09,Mana Drain,Control,52.88
+2026-12-10,Mana Drain,Control,53.3
+2026-12-11,Mana Drain,Control,53.81
+2026-12-12,Mana Drain,Control,54.84
+2026-12-13,Mana Drain,Control,54.84
+2026-12-14,Mana Drain,Control,55.2
+2026-12-15,Mana Drain,Control,55.61
+2026-12-16,Mana Drain,Control,55.5
+2026-12-17,Mana Drain,Control,56.22
+2026-12-18,Mana Drain,Control,56.46
+2026-12-19,Mana Drain,Control,57.46
+2026-12-20,Mana Drain,Control,57.69
+2026-12-21,Mana Drain,Control,57.73
+2026-12-22,Mana Drain,Control,57.48
+2026-09-23,Mox Amber,Added to GC,87.47
+2026-09-24,Mox Amber,Added to GC,87.52
+2026-09-25,Mox Amber,Added to GC,87.94
+2026-09-26,Mox Amber,Added to GC,87.74
+2026-09-27,Mox Amber,Added to GC,87.82
+2026-09-28,Mox Amber,Added to GC,87.79
+2026-09-29,Mox Amber,Added to GC,87.97
+2026-09-30,Mox Amber,Added to GC,87.97
+2026-10-01,Mox Amber,Added to GC,87.6
+2026-10-02,Mox Amber,Added to GC,87.71
+2026-10-03,Mox Amber,Added to GC,87.71
+2026-10-04,Mox Amber,Added to GC,87.71
+2026-10-05,Mox Amber,Added to GC,87.79
+2026-10-06,Mox Amber,Added to GC,87.04
+2026-10-07,Mox Amber,Added to GC,86.67
+2026-10-08,Mox Amber,Added to GC,86.61
+2026-10-09,Mox Amber,Added to GC,86.61
+2026-10-10,Mox Amber,Added to GC,86.41
+2026-10-11,Mox Amber,Added to GC,86.45
+2026-10-12,Mox Amber,Added to GC,85.75
+2026-10-13,Mox Amber,Added to GC,85.13
+2026-10-15,Mox Amber,Added to GC,84.76
+2026-10-16,Mox Amber,Added to GC,84.76
+2026-10-17,Mox Amber,Added to GC,84.91
+2026-10-18,Mox Amber,Added to GC,85.06
+2026-10-19,Mox Amber,Added to GC,84.7
+2026-10-20,Mox Amber,Added to GC,84.71
+2026-10-21,Mox Amber,Added to GC,84.19
+2026-10-22,Mox Amber,Added to GC,84.19
+2026-10-23,Mox Amber,Added to GC,84.33
+2026-10-24,Mox Amber,Added to GC,84.16
+2026-10-25,Mox Amber,Added to GC,84.03
+2026-10-26,Mox Amber,Added to GC,82.71
+2026-10-27,Mox Amber,Added to GC,81.48
+2026-10-28,Mox Amber,Added to GC,81.2
+2026-10-29,Mox Amber,Added to GC,81.03
+2026-10-30,Mox Amber,Added to GC,81.39
+2026-10-31,Mox Amber,Added to GC,81.59
+2026-11-01,Mox Amber,Added to GC,81.59
+2026-11-02,Mox Amber,Added to GC,82.29
+2026-11-03,Mox Amber,Added to GC,83.63
+2026-11-04,Mox Amber,Added to GC,84.07
+2026-11-05,Mox Amber,Added to GC,84.51
+2026-11-06,Mox Amber,Added to GC,84.84
+2026-11-07,Mox Amber,Added to GC,84.6
+2026-11-08,Mox Amber,Added to GC,84.6
+2026-11-09,Mox Amber,Added to GC,84.6
+2026-11-10,Mox Amber,Added to GC,84.23
+2026-11-11,Mox Amber,Added to GC,84.06
+2026-11-12,Mox Amber,Added to GC,84.06
+2026-11-13,Mox Amber,Added to GC,84.06
+2026-11-14,Mox Amber,Added to GC,83.64
+2026-11-15,Mox Amber,Added to GC,82.01
+2026-11-16,Mox Amber,Added to GC,82.01
+2026-11-17,Mox Amber,Added to GC,81.85
+2026-11-18,Mox Amber,Added to GC,81.61
+2026-11-19,Mox Amber,Added to GC,81.7
+2026-11-20,Mox Amber,Added to GC,81.56
+2026-11-21,Mox Amber,Added to GC,81.56
+2026-11-22,Mox Amber,Added to GC,81.56
+2026-11-23,Mox Amber,Added to GC,81.58
+2026-11-24,Mox Amber,Added to GC,82.1
+2026-11-25,Mox Amber,Added to GC,82.1
+2026-11-26,Mox Amber,Added to GC,82.15
+2026-11-27,Mox Amber,Added to GC,82.09
+2026-11-28,Mox Amber,Added to GC,83.04
+2026-11-29,Mox Amber,Added to GC,82.42
+2026-11-30,Mox Amber,Added to GC,82.74
+2026-12-01,Mox Amber,Added to GC,81.81
+2026-12-02,Mox Amber,Added to GC,82.37
+2026-12-03,Mox Amber,Added to GC,82.9
+2026-12-04,Mox Amber,Added to GC,84.08
+2026-12-05,Mox Amber,Added to GC,84.68
+2026-12-06,Mox Amber,Added to GC,84.83
+2026-12-07,Mox Amber,Added to GC,85.51
+2026-12-08,Mox Amber,Added to GC,87.17
+2026-12-09,Mox Amber,Added to GC,87.06
+2026-12-10,Mox Amber,Added to GC,86.72
+2026-12-11,Mox Amber,Added to GC,87.01
+2026-12-12,Mox Amber,Added to GC,87.01
+2026-12-13,Mox Amber,Added to GC,87.23
+2026-12-14,Mox Amber,Added to GC,87.4
+2026-12-15,Mox Amber,Added to GC,87.4
+2026-12-16,Mox Amber,Added to GC,87.68
+2026-12-17,Mox Amber,Added to GC,87.87
+2026-12-18,Mox Amber,Added to GC,88.16
+2026-12-19,Mox Amber,Added to GC,88.87
+2026-12-20,Mox Amber,Added to GC,89.33
+2026-12-21,Mox Amber,Added to GC,89.27
+2026-12-22,Mox Amber,Added to GC,89.7
+2026-09-23,Mox Opal,Added to GC,241.82
+2026-09-24,Mox Opal,Added to GC,242.3
+2026-09-25,Mox Opal,Added to GC,242.3
+2026-09-26,Mox Opal,Added to GC,242.3
+2026-09-27,Mox Opal,Added to GC,242.3
+2026-09-28,Mox Opal,Added to GC,242.3
+2026-09-29,Mox Opal,Added to GC,242.25
+2026-09-30,Mox Opal,Added to GC,242.25
+2026-10-01,Mox Opal,Added to GC,241.15
+2026-10-02,Mox Opal,Added to GC,241.21
+2026-10-03,Mox Opal,Added to GC,241.21
+2026-10-04,Mox Opal,Added to GC,239.69
+2026-10-05,Mox Opal,Added to GC,237.16
+2026-10-06,Mox Opal,Added to GC,237.16
+2026-10-07,Mox Opal,Added to GC,237.16
+2026-10-08,Mox Opal,Added to GC,236.1
+2026-10-09,Mox Opal,Added to GC,229.58
+2026-10-10,Mox Opal,Added to GC,229.58
+2026-10-11,Mox Opal,Added to GC,229.58
+2026-10-12,Mox Opal,Added to GC,227.29
+2026-10-13,Mox Opal,Added to GC,227.29
+2026-10-15,Mox Opal,Added to GC,227.3
+2026-10-16,Mox Opal,Added to GC,227.3
+2026-10-17,Mox Opal,Added to GC,227.3
+2026-10-18,Mox Opal,Added to GC,224.87
+2026-10-19,Mox Opal,Added to GC,224.87
+2026-10-20,Mox Opal,Added to GC,224.87
+2026-10-21,Mox Opal,Added to GC,224.87
+2026-10-22,Mox Opal,Added to GC,224.87
+2026-10-23,Mox Opal,Added to GC,223.03
+2026-10-24,Mox Opal,Added to GC,223.03
+2026-10-25,Mox Opal,Added to GC,223.03
+2026-10-26,Mox Opal,Added to GC,222.0
+2026-10-27,Mox Opal,Added to GC,222.0
+2026-10-28,Mox Opal,Added to GC,222.0
+2026-10-29,Mox Opal,Added to GC,222.0
+2026-10-30,Mox Opal,Added to GC,222.0
+2026-10-31,Mox Opal,Added to GC,222.0
+2026-11-01,Mox Opal,Added to GC,221.6
+2026-11-02,Mox Opal,Added to GC,221.6
+2026-11-03,Mox Opal,Added to GC,221.6
+2026-11-04,Mox Opal,Added to GC,221.6
+2026-11-05,Mox Opal,Added to GC,221.6
+2026-11-06,Mox Opal,Added to GC,221.6
+2026-11-07,Mox Opal,Added to GC,222.62
+2026-11-08,Mox Opal,Added to GC,222.62
+2026-11-09,Mox Opal,Added to GC,220.67
+2026-11-10,Mox Opal,Added to GC,218.58
+2026-11-11,Mox Opal,Added to GC,218.58
+2026-11-12,Mox Opal,Added to GC,218.58
+2026-11-13,Mox Opal,Added to GC,217.92
+2026-11-14,Mox Opal,Added to GC,216.3
+2026-11-15,Mox Opal,Added to GC,213.72
+2026-11-16,Mox Opal,Added to GC,212.95
+2026-11-17,Mox Opal,Added to GC,212.95
+2026-11-18,Mox Opal,Added to GC,211.1
+2026-11-19,Mox Opal,Added to GC,209.7
+2026-11-20,Mox Opal,Added to GC,209.3
+2026-11-21,Mox Opal,Added to GC,209.3
+2026-11-22,Mox Opal,Added to GC,209.21
+2026-11-23,Mox Opal,Added to GC,207.15
+2026-11-24,Mox Opal,Added to GC,207.15
+2026-11-25,Mox Opal,Added to GC,207.15
+2026-11-26,Mox Opal,Added to GC,207.15
+2026-11-27,Mox Opal,Added to GC,207.09
+2026-11-28,Mox Opal,Added to GC,203.0
+2026-11-29,Mox Opal,Added to GC,202.0
+2026-11-30,Mox Opal,Added to GC,201.08
+2026-12-01,Mox Opal,Added to GC,200.42
+2026-12-02,Mox Opal,Added to GC,200.42
+2026-12-03,Mox Opal,Added to GC,202.06
+2026-12-04,Mox Opal,Added to GC,201.06
+2026-12-05,Mox Opal,Added to GC,201.06
+2026-12-06,Mox Opal,Added to GC,200.69
+2026-12-07,Mox Opal,Added to GC,201.8
+2026-12-08,Mox Opal,Added to GC,202.45
+2026-12-09,Mox Opal,Added to GC,202.96
+2026-12-10,Mox Opal,Added to GC,202.46
+2026-12-11,Mox Opal,Added to GC,202.46
+2026-12-12,Mox Opal,Added to GC,202.34
+2026-12-13,Mox Opal,Added to GC,202.34
+2026-12-14,Mox Opal,Added to GC,202.59
+2026-12-15,Mox Opal,Added to GC,202.76
+2026-12-16,Mox Opal,Added to GC,205.75
+2026-12-17,Mox Opal,Added to GC,206.43
+2026-12-18,Mox Opal,Added to GC,206.86
+2026-12-19,Mox Opal,Added to GC,208.08
+2026-12-20,Mox Opal,Added to GC,208.08
+2026-12-21,Mox Opal,Added to GC,208.36
+2026-12-22,Mox Opal,Added to GC,207.95
+2026-09-23,Sylvan Library,Control,28.68
+2026-09-24,Sylvan Library,Control,28.82
+2026-09-25,Sylvan Library,Control,28.82
+2026-09-26,Sylvan Library,Control,28.79
+2026-09-27,Sylvan Library,Control,28.77
+2026-09-28,Sylvan Library,Control,29.0
+2026-09-29,Sylvan Library,Control,29.0
+2026-09-30,Sylvan Library,Control,29.0
+2026-10-01,Sylvan Library,Control,29.0
+2026-10-02,Sylvan Library,Control,29.0
+2026-10-03,Sylvan Library,Control,29.0
+2026-10-04,Sylvan Library,Control,28.69
+2026-10-05,Sylvan Library,Control,28.69
+2026-10-06,Sylvan Library,Control,28.69
+2026-10-07,Sylvan Library,Control,28.62
+2026-10-08,Sylvan Library,Control,28.62
+2026-10-09,Sylvan Library,Control,28.89
+2026-10-10,Sylvan Library,Control,28.89
+2026-10-11,Sylvan Library,Control,28.89
+2026-10-12,Sylvan Library,Control,28.96
+2026-10-13,Sylvan Library,Control,28.96
+2026-10-15,Sylvan Library,Control,28.88
+2026-10-16,Sylvan Library,Control,28.8
+2026-10-17,Sylvan Library,Control,28.45
+2026-10-18,Sylvan Library,Control,28.41
+2026-10-19,Sylvan Library,Control,28.41
+2026-10-20,Sylvan Library,Control,28.08
+2026-10-21,Sylvan Library,Control,28.08
+2026-10-22,Sylvan Library,Control,28.08
+2026-10-23,Sylvan Library,Control,28.08
+2026-10-24,Sylvan Library,Control,27.9
+2026-10-25,Sylvan Library,Control,27.7
+2026-10-26,Sylvan Library,Control,27.62
+2026-10-27,Sylvan Library,Control,27.62
+2026-10-28,Sylvan Library,Control,27.5
+2026-10-29,Sylvan Library,Control,27.5
+2026-10-30,Sylvan Library,Control,27.48
+2026-10-31,Sylvan Library,Control,27.43
+2026-11-01,Sylvan Library,Control,27.35
+2026-11-02,Sylvan Library,Control,27.35
+2026-11-03,Sylvan Library,Control,27.35
+2026-11-04,Sylvan Library,Control,27.01
+2026-11-05,Sylvan Library,Control,27.01
+2026-11-06,Sylvan Library,Control,27.05
+2026-11-07,Sylvan Library,Control,27.05
+2026-11-08,Sylvan Library,Control,27.05
+2026-11-09,Sylvan Library,Control,27.05
+2026-11-10,Sylvan Library,Control,27.32
+2026-11-11,Sylvan Library,Control,27.02
+2026-11-12,Sylvan Library,Control,27.02
+2026-11-13,Sylvan Library,Control,27.02
+2026-11-14,Sylvan Library,Control,27.06
+2026-11-15,Sylvan Library,Control,27.01
+2026-11-16,Sylvan Library,Control,27.01
+2026-11-17,Sylvan Library,Control,27.0
+2026-11-18,Sylvan Library,Control,27.0
+2026-11-19,Sylvan Library,Control,27.15
+2026-11-20,Sylvan Library,Control,27.15
+2026-11-21,Sylvan Library,Control,27.16
+2026-11-22,Sylvan Library,Control,27.16
+2026-11-23,Sylvan Library,Control,27.16
+2026-11-24,Sylvan Library,Control,27.25
+2026-11-25,Sylvan Library,Control,27.24
+2026-11-26,Sylvan Library,Control,27.3
+2026-11-27,Sylvan Library,Control,27.3
+2026-11-28,Sylvan Library,Control,27.53
+2026-11-29,Sylvan Library,Control,27.48
+2026-11-30,Sylvan Library,Control,27.48
+2026-12-01,Sylvan Library,Control,27.51
+2026-12-02,Sylvan Library,Control,28.04
+2026-12-03,Sylvan Library,Control,28.25
+2026-12-04,Sylvan Library,Control,28.47
+2026-12-05,Sylvan Library,Control,28.47
+2026-12-06,Sylvan Library,Control,28.5
+2026-12-07,Sylvan Library,Control,28.5
+2026-12-08,Sylvan Library,Control,28.5
+2026-12-09,Sylvan Library,Control,28.8
+2026-12-10,Sylvan Library,Control,28.86
+2026-12-11,Sylvan Library,Control,28.92
+2026-12-12,Sylvan Library,Control,29.14
+2026-12-13,Sylvan Library,Control,28.9
+2026-12-14,Sylvan Library,Control,28.9
+2026-12-15,Sylvan Library,Control,28.9
+2026-12-16,Sylvan Library,Control,28.9
+2026-12-17,Sylvan Library,Control,28.77
+2026-12-18,Sylvan Library,Control,28.96
+2026-12-19,Sylvan Library,Control,28.96
+2026-12-20,Sylvan Library,Control,28.96
+2026-12-21,Sylvan Library,Control,28.49
+2026-12-22,Sylvan Library,Control,28.55
+2026-09-23,Tainted Pact,Added to GC,67.74
+2026-09-24,Tainted Pact,Added to GC,64.47
+2026-09-25,Tainted Pact,Added to GC,64.47
+2026-09-26,Tainted Pact,Added to GC,64.47
+2026-09-27,Tainted Pact,Added to GC,64.47
+2026-09-28,Tainted Pact,Added to GC,64.47
+2026-09-29,Tainted Pact,Added to GC,64.47
+2026-09-30,Tainted Pact,Added to GC,64.47
+2026-10-01,Tainted Pact,Added to GC,64.47
+2026-10-02,Tainted Pact,Added to GC,64.47
+2026-10-03,Tainted Pact,Added to GC,64.26
+2026-10-04,Tainted Pact,Added to GC,64.26
+2026-10-05,Tainted Pact,Added to GC,64.26
+2026-10-06,Tainted Pact,Added to GC,64.26
+2026-10-07,Tainted Pact,Added to GC,64.26
+2026-10-08,Tainted Pact,Added to GC,64.26
+2026-10-09,Tainted Pact,Added to GC,63.64
+2026-10-10,Tainted Pact,Added to GC,63.64
+2026-10-11,Tainted Pact,Added to GC,63.64
+2026-10-12,Tainted Pact,Added to GC,63.64
+2026-10-13,Tainted Pact,Added to GC,62.98
+2026-10-15,Tainted Pact,Added to GC,62.98
+2026-10-16,Tainted Pact,Added to GC,59.89
+2026-10-17,Tainted Pact,Added to GC,59.89
+2026-10-18,Tainted Pact,Added to GC,59.89
+2026-10-19,Tainted Pact,Added to GC,59.89
+2026-10-20,Tainted Pact,Added to GC,59.89
+2026-10-21,Tainted Pact,Added to GC,59.89
+2026-10-22,Tainted Pact,Added to GC,59.89
+2026-10-23,Tainted Pact,Added to GC,57.71
+2026-10-24,Tainted Pact,Added to GC,55.3
+2026-10-25,Tainted Pact,Added to GC,55.3
+2026-10-26,Tainted Pact,Added to GC,55.3
+2026-10-27,Tainted Pact,Added to GC,55.3
+2026-10-28,Tainted Pact,Added to GC,55.3
+2026-10-29,Tainted Pact,Added to GC,55.3
+2026-10-30,Tainted Pact,Added to GC,55.3
+2026-10-31,Tainted Pact,Added to GC,55.3
+2026-11-01,Tainted Pact,Added to GC,55.3
+2026-11-02,Tainted Pact,Added to GC,55.04
+2026-11-03,Tainted Pact,Added to GC,55.04
+2026-11-04,Tainted Pact,Added to GC,55.04
+2026-11-05,Tainted Pact,Added to GC,55.04
+2026-11-06,Tainted Pact,Added to GC,55.04
+2026-11-07,Tainted Pact,Added to GC,55.04
+2026-11-08,Tainted Pact,Added to GC,55.04
+2026-11-09,Tainted Pact,Added to GC,55.04
+2026-11-10,Tainted Pact,Added to GC,54.28
+2026-11-11,Tainted Pact,Added to GC,54.28
+2026-11-12,Tainted Pact,Added to GC,54.28
+2026-11-13,Tainted Pact,Added to GC,54.28
+2026-11-14,Tainted Pact,Added to GC,54.28
+2026-11-15,Tainted Pact,Added to GC,54.28
+2026-11-16,Tainted Pact,Added to GC,54.28
+2026-11-17,Tainted Pact,Added to GC,52.83
+2026-11-18,Tainted Pact,Added to GC,52.83
+2026-11-19,Tainted Pact,Added to GC,52.21
+2026-11-20,Tainted Pact,Added to GC,51.73
+2026-11-21,Tainted Pact,Added to GC,51.73
+2026-11-22,Tainted Pact,Added to GC,51.06
+2026-11-23,Tainted Pact,Added to GC,51.06
+2026-11-24,Tainted Pact,Added to GC,51.06
+2026-11-25,Tainted Pact,Added to GC,50.33
+2026-11-26,Tainted Pact,Added to GC,50.33
+2026-11-27,Tainted Pact,Added to GC,50.33
+2026-11-28,Tainted Pact,Added to GC,49.9
+2026-11-29,Tainted Pact,Added to GC,49.37
+2026-11-30,Tainted Pact,Added to GC,48.91
+2026-12-01,Tainted Pact,Added to GC,46.8
+2026-12-02,Tainted Pact,Added to GC,46.8
+2026-12-03,Tainted Pact,Added to GC,46.8
+2026-12-04,Tainted Pact,Added to GC,46.8
+2026-12-05,Tainted Pact,Added to GC,46.8
+2026-12-06,Tainted Pact,Added to GC,46.8
+2026-12-07,Tainted Pact,Added to GC,46.8
+2026-12-08,Tainted Pact,Added to GC,46.8
+2026-12-09,Tainted Pact,Added to GC,46.8
+2026-12-10,Tainted Pact,Added to GC,45.8
+2026-12-11,Tainted Pact,Added to GC,45.8
+2026-12-12,Tainted Pact,Added to GC,44.68
+2026-12-13,Tainted Pact,Added to GC,44.68
+2026-12-14,Tainted Pact,Added to GC,44.68
+2026-12-15,Tainted Pact,Added to GC,44.25
+2026-12-16,Tainted Pact,Added to GC,43.78
+2026-12-17,Tainted Pact,Added to GC,43.31
+2026-12-18,Tainted Pact,Added to GC,42.2
+2026-12-19,Tainted Pact,Added to GC,41.77
+2026-12-20,Tainted Pact,Added to GC,41.77
+2026-12-21,Tainted Pact,Added to GC,42.22
+2026-12-22,Tainted Pact,Added to GC,43.47
